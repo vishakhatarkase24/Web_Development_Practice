@@ -1,0 +1,242 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #eef2f7;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+/* Main Profile Card */
+.profile-card {
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    border-radius: 22px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+    transition: 0.4s ease;
+}
+
+/* Card Hover */
+.profile-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.16);
+}
+
+/* Header */
+.card-header {
+    height: 125px;
+    background: linear-gradient(135deg, #17243b, #3975ef);
+    display: flex;
+    justify-content: flex-end;
+    padding: 22px;
+}
+
+/* Status */
+.status {
+    color: #9af0b8;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* Status Circle */
+.status i {
+    font-size: 8px;
+}
+
+/* Image Section */
+.image {
+    margin-top: -68px;
+    position: relative;
+}
+
+/* Profile Image */
+.profile-img {
+    width: 135px;
+    height: 135px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    outline: 3px solid #3975ef;
+}
+
+/* Text Data */
+.text-data {
+    padding: 20px 28px 25px;
+}
+
+/* Name */
+.text-data h1 {
+    color: #17243b;
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+/* Designation */
+.text-data h3 {
+    color: #3975ef;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+
+/* Description */
+.description {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+/* Section Title */
+.section-title {
+    color: #17243b;
+    font-size: 16px;
+    margin: 20px 0 13px;
+}
+
+/* Skills */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 9px;
+}
+
+/* Skill Items */
+.skills span {
+    background: #eaf0ff;
+    color: #3975ef;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* Skill Hover */
+.skills span:hover {
+    background: #3975ef;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* Education */
+.education {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: #f5f7fb;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.education i {
+    font-size: 28px;
+    color: #3975ef;
+}
+
+.education h4 {
+    color: #17243b;
+    font-size: 12px;
+}
+
+.education p {
+    color: #777;
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+/* Button Design */
+.btn {
+    text-decoration: none;
+    background: #3975ef;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* Button Hover */
+.btn:hover {
+    background: #17243b;
+    transform: translateY(-3px);
+}
+
+.btn i {
+    font-size: 15px;
+    vertical-align: middle;
+}
+
+/* Footer */
+.footer {
+    border-top: 1px solid #eee;
+    margin-top: 25px;
+    padding-top: 15px;
+}
+
+.footer p {
+    color: #3975ef;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.footer span {
+    display: block;
+    color: #999;
+    font-size: 10px;
+    margin-top: 6px;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+
+    .profile-card {
+        max-width: 350px;
+    }
+
+    .text-data {
+        padding: 18px;
+    }
+
+    .text-data h1 {
+        font-size: 22px;
+    }
+
+    .buttons {
+        gap: 8px;
+    }
+
+    .btn {
+        padding: 10px 16px;
+    }
+}
